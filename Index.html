@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    rel="stylesheet">
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+        height: 100vh;
+        background: linear-gradient(to bottom, hsl(0, 66%, 44%), red);
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        color: white;
+        animation: float 700ms ease-in-out 100ms infinite;
+    }
+     .float {animation: float 1s ease-in-out infinite;}
+    @keyframes float {
+        0% {
+            opacity: 0.5;
+            background: aqua;
+        }
+
+        50% {
+            opacity: 9;
+            background: blueviolet;
+        }
+
+        100% {
+            opacity: 0.5;
+            
+        }
+    }
+    .Container {
+        text-align: center;
+        padding: 4rem;
+    }
+    .Container h1 {
+        font-size: 120px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .Container p {
+        font-size: 16px;
+        letter-spacing: 1px;
+        margin-bottom: 30px;
+        text-transform: uppercase;
+    }
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+    .btn-home {
+        padding: 12px 25px;
+        border-radius: 50px;
+        border: 2px solid white;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn-contact {
+         padding: 12px 25px;
+        border-radius: 50px;
+        border: 2px solid white;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .btn-home {
+        background-color: white;
+        color: #b31217;
+    }
+
+    /* .btn-home:hover {
+        background: transparent;
+        color: white;
+    } */
+    .btn-contact{
+        background: transparent;
+        color: white;
+    }
+
+
+        
+    /* .btn-contact:hover {
+        background: white;
+        color: #b31217;
+    } */
+</style>
+</head>
+<body>
+  <section>
+    <div class="Container">
+        <h1>404</h1>
+    <p>We Are SORRY,BUT THE PAGE YOU REQUESTED WAS NOT FOUND</p>
+  
+    <div class="buttons">
+        <button class="btn-home">GO HOME</button> 
+        <button class="btn-contact">CONTACT US</button>
+         </div>
+        <br>
+        <i class="fa-brands fa-facebook fa-spin">
+        </i>
+<i class="fa-brands fa-twitter fa-bounce">
+        </i>
+        <i class="fa-brands fa-instagram fa-spin">
+
+        </i>
+        <i class="fa-brands fa-google fa-bounce"></i>
+   
+    </div>
+  </section>  
+  </body>
+</html>  
+    
+   
+
+    
+ 
+    
